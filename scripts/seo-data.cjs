@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 
 const SITE = 'https://timesquarellc.com';
-const DEFAULT_OG_IMAGE = `${SITE}/og-image-1200x630.png`;
+const DEFAULT_OG_IMAGE = `${SITE}/social-card.png`;
 const BLOG_DIR = path.join(__dirname, '../content/blog');
 
 const STATIC_ROUTES = [
